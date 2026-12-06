@@ -48,7 +48,7 @@ export default function HelpPage() {
           viewport={{ once: true }}
         >
           <div className="space-y-6 lg:space-y-12">
-            <motion.div
+            <motion.h1
               className="flex items-center justify-center"
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -59,7 +59,7 @@ export default function HelpPage() {
                 <>
                   <Image
                     src="/app_logo.svg"
-                    alt="App Logo"
+                    alt="GamutCut"
                     width={200}
                     height={200}
                     priority
@@ -76,7 +76,7 @@ export default function HelpPage() {
                   </span>
                   <Image
                     src="/app_logo.svg"
-                    alt="App Logo"
+                    alt="GamutCut"
                     width={200}
                     height={200}
                     priority
@@ -84,7 +84,7 @@ export default function HelpPage() {
                   />
                 </>
               )}
-            </motion.div>
+            </motion.h1>
             <motion.p
               className="text-sm text-label/80 max-w-lg sm:max-w-3xl sm:text-lg lg:text-xl lg:max-w-4xl mx-auto leading-relaxed lg:leading-relaxed"
               initial={{ opacity: 0, y: 30 }}
@@ -98,7 +98,7 @@ export default function HelpPage() {
         </motion.div>
 
         {/* GamutCutの特徴 */}
-        <motion.div
+        <motion.h2
           className="flex items-center justify-center mt-32 mb-12 lg:mb-14"
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -109,7 +109,7 @@ export default function HelpPage() {
             <>
               <Image
                 src="/app_logo.svg"
-                alt="App Logo"
+                alt="GamutCut"
                 width={200}
                 height={200}
                 priority
@@ -122,7 +122,7 @@ export default function HelpPage() {
               <span className="text-2xl md:text-3xl lg:text-5xl pt-3 lg:pt-5 pr-2 lg:pr-4 font-bold text-label">{t('features_title')}</span>
               <Image
                 src="/app_logo.svg"
-                alt="App Logo"
+                alt="GamutCut"
                 width={200}
                 height={200}
                 priority
@@ -130,7 +130,7 @@ export default function HelpPage() {
               />
             </>
           )}
-        </motion.div>
+        </motion.h2>
         <motion.div
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-32 items-stretch"
           initial={{ opacity: 0 }}

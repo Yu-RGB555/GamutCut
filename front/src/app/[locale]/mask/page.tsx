@@ -70,6 +70,8 @@ export default function CreateGamutMask() {
         <div className="grid grid-cols-1 gap-y-16">
           {/* マスク作成セクション */}
           <div className="w-full">
+            {/* H1 tag missing or empty 対策 */}
+            <h1 className="sr-only">{t('title')}</h1>
             <MaskMaking
               onSaveSuccess={fetchPresetsAfterSave}
               copiedMaskData={copiedMaskData} // 「コピーして編集」用
