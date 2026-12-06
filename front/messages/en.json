@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "GamutCut - Gamut Mask Creation Tool",
-    "description": "GamutCut is a tool site where you can create 'Gamut Masks' used in the 'Gamut Mapping' coloring method to create a sense of unity, without logging in. It uses the HSV color wheel model suitable for digital illustrations, so it can be used with a wide range of graphic paint software.",
+    "description": "GamutCut is a gamut mask tool for the gamut mapping coloring method. No login required. Built on the HSV color wheel, it works with most paint software.",
     "og_title": "GamutCut - Gamut Mask Creation Tool",
     "og_description": "A tool to create gamut masks that bring unity to digital illustration coloring. Use it now without logging in!",
     "twitter_title": "GamutCut - Gamut Mask Creation Tool",
@@ -58,6 +58,7 @@
     "others": "Others"
   },
   "CreateMask": {
+    "title": "Create Gamut Mask",
     "quick_guide": "Quick Guide",
     "zoom_in_or_out": "Zoom In/Out",
     "add_mask": "Add Mask",
